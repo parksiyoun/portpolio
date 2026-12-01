@@ -10,10 +10,6 @@ if (menuButton && menu) {
   });
 }
 
-document.querySelectorAll('[data-year]').forEach((element) => {
-  element.textContent = new Date().getFullYear();
-});
-
 const sectionLinks = [...document.querySelectorAll('.study-toc .side-link')];
 const studySections = sectionLinks
   .map((link) => document.querySelector(link.getAttribute('href')))
